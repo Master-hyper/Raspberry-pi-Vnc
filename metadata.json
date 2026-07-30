@@ -1,0 +1,6 @@
+{
+  "name": "PiConnect VNC & Monitor",
+  "description": "Remote VNC desktop viewer and real-time CPU temperature & network statistics monitor for Raspberry Pi 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
